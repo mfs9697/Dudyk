@@ -1,0 +1,72 @@
+{
+  "material1": {
+    "max": 1.0051109958139697,
+    "new_points": 43,
+    "max_new": 1.0051109958139697,
+    "new_r": 0.985,
+    "new_theta_deg": 0.0,
+    "max_new_before": 0.5367612837142715,
+    "max_diff_safe": 0.008882773813967904,
+    "max_diff": 0.011143191023405441,
+    "refined_max": 1.003171981282804,
+    "refined_max_interior": 0.9999861794617837,
+    "refined_max_interior_away_tip": 0.9999861794617837,
+    "refined_new_points": 38,
+    "robust_new_points": 0,
+    "max_delta_interior": 0.4589183573242729,
+    "delta_point_r": 0.98,
+    "delta_point_local_angle_deg": 0.75,
+    "delta_point_before": 0.5384541486746143,
+    "delta_point_after": 0.9973725059988872,
+    "delta_point_error": 0.0008805373799748439,
+    "refined_error_interior_away_tip": 0.0005297539511605054,
+    "refined_error_max": 0.012450536749029961
+  },
+  "material2": {
+    "max": -0.10771187766147643,
+    "new_points": 0,
+    "max_new": null,
+    "new_r": null,
+    "new_theta_deg": null,
+    "max_new_before": null,
+    "max_diff_safe": 0.0013506744548443805,
+    "max_diff": 0.002448001887625395,
+    "refined_max": -0.10766450683068135,
+    "refined_max_interior": -0.19740328968988513,
+    "refined_max_interior_away_tip": -0.19740328968988513,
+    "refined_new_points": 0,
+    "robust_new_points": 0,
+    "max_delta_interior": 2.509373157223175,
+    "delta_point_r": 0.010218446826725899,
+    "delta_point_local_angle_deg": 42.0,
+    "delta_point_before": -6.567486048592668,
+    "delta_point_after": -4.058112891369493,
+    "delta_point_error": 0.0006565524839743375,
+    "refined_error_interior_away_tip": 0.0006848113122961408,
+    "refined_error_max": 0.0013006703305613598
+  },
+  "bc": {
+    "zone_normal_maxerr": 0.0013538795722163321,
+    "zone_shear_maxerr": 4.85171892202966e-16,
+    "interface_normal_jump": 1.7763568394002505e-15,
+    "interface_max_normal": -0.11271557338492516,
+    "interface_shear": 2.9656258499134936e-16
+  },
+  "parameters": {
+    "alpha_deg": 45,
+    "E1_E2": 0.5,
+    "lambda": -0.6131972265738931,
+    "lambda_i": -0.39383080898547973,
+    "P": 0.5318097528922918,
+    "Gplus_minus1": 0.9963021541707943,
+    "Gplus_minusa": 0.9986638626149419,
+    "r_min": 0.002,
+    "r_max": 8.0
+  },
+  "refined_bc": {
+    "zone_normal_maxerr": 0.000352380151396936,
+    "interface_normal_jump": 1.7763568394002505e-15,
+    "interface_max_normal": -0.112653750533619,
+    "interface_shear": 4.528540065419402e-16
+  }
+}
