@@ -1,0 +1,27 @@
+\documentclass[12pt,a4paper]{article}
+\input{preamble}
+\graphicspath{{figures/}}
+\title{Перерозподіл напружень та оцінка меж застосовності когезійної моделі відгалуження тріщини з кутової точки межі поділу матеріалів}
+\author{Матеріал для наукового обговорення з М.~В.~Дудиком}
+\date{28 листопада 2026 р.}
+% За потреби замініть \showplanfalse на \showplantrue для перегляду тез наступних розділів.
+\newif\ifshowplan
+\showplanfalse
+\begin{document}
+\maketitle
+\noindent\textit{Робоча наукова записка. Розділ 1 для обговорення.}
+\input{sections/01_introduction}
+\ifshowplan
+\clearpage
+\noindent\textbf{План наступних розділів (робочі тези).}
+\input{sections/02_problem}
+\input{sections/03_reconstruction}
+\input{sections/04_stress_fields}
+\input{sections/05_elastic_admissibility}
+\input{sections/06_discussion}
+\input{sections/07_conclusions}
+\appendix
+\input{sections/A_verification}
+\fi
+\input{references}
+\end{document}
