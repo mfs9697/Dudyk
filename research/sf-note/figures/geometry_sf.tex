@@ -1,0 +1,43 @@
+% Schematic geometry; independent of all archived numerical figures.
+\begin{tikzpicture}[x=0.94cm,y=0.94cm,>=stealth,
+  every node/.style={font=\small},
+  crack/.style={black,line width=1.35pt},
+  cohesive/.style={draw=teal!75!black,line width=1.6pt},
+  interface/.style={draw=black!65,line width=0.6pt},
+  axisline/.style={draw=black!45,densely dashed,line width=0.45pt}]
+\foreach \offset/\tag in {0/а,7.8/б}{
+  \begin{scope}[xshift=\offset cm]
+    \fill[blue!6] (-3.55,-2.0) rectangle (3.55,2.0);
+    \fill[orange!12] (0,0)--(2,2)--(3.55,2)--(3.55,-2)--(2,-2)--cycle;
+    \draw[black!30,line width=.4pt] (-3.55,-2) rectangle (3.55,2);
+    \draw[axisline] (-3.42,0)--(3.37,0);
+    \draw[interface] (0,0)--(2,2);
+    \draw[interface] (0,0)--(2,-2);
+    \draw[crack] (0,0)--(1.52,1.52);
+    \draw[crack] (0,0)--(1.52,-1.52);
+    \fill (1.52,1.52) circle (1.1pt);
+    \fill (1.52,-1.52) circle (1.1pt);
+    \draw[->,thin] (0,0)--(3.37,0) node[right,inner sep=1pt] {$x$};
+    \draw[->,thin] (0,0)--(0,1.87) node[above,inner sep=1pt] {$y$};
+    \draw[thin] (0.78,0) arc[start angle=0,end angle=45,radius=.78cm];
+    \node at (1.02,.41) {$\alpha$};
+    \node[above left,inner sep=1pt] at (0,0) {$O$};
+    \fill (0,0) circle (1.25pt);
+    \node at (-2.48,1.43) {$E_1,\nu_1$};
+    \node at (2.66,.66) {$E_2,\nu_2$};
+    \node[above left,inner sep=1pt] at (.88,.88) {$l$};
+    \node[below] at (0,-2.02) {(\tag)};
+    \ifdim\offset pt>0pt
+      \draw[cohesive] (-1.85,0)--(0,0);
+      \fill[teal!75!black] (-1.85,0) circle (1.5pt);
+      \node[above left,inner sep=1pt] at (-1.85,0) {$D$};
+      \draw[thin,black!65] (-1.85,-.13)--(-1.85,-.47)
+         (0,-.13)--(0,-.47);
+      \draw[<->,thin] (-1.85,-.40)--(0,-.40)
+          node[midway,below,inner sep=1.4pt] {$d_1$};
+      \node[teal!65!black,align=center] at (-1.45,-1.29)
+         {$\sigma_{\theta\theta}=\sigma_c$\\$\tau_{r\theta}=0$};
+    \fi
+  \end{scope}
+}
+\end{tikzpicture}
