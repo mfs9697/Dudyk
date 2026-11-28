@@ -36,6 +36,7 @@ python verification/check_s03_spectra.py PATH_TO_PILOT_ZIP
 python verification/check_s04_pole.py PATH_TO_PILOT_ZIP evidence/axis_profile.csv
 python verification/check_s05_domains.py PATH_TO_VIOLATION_ZIP
 python verification/check_sa_moments.py PATH_TO_PILOT_ZIP
+python verification/check_final_spectra.py PATH_TO_PILOT_ZIP
 ```
 
 Для повторного запуску первинних програм розпакувати архіви в окремі робочі каталоги, не перезаписуючи архівні дані. У пілотному каталозі послідовно запускати stress_pilot.py, refine_pilot.py; для профілю покласти axis.py поряд зі stress_pilot.py; у каталозі дослідження перевищення запускати violation.py та plot_violation.py. Первинні програми записують результати у свої робочі каталоги. Перевірні скрипти не замінюють незалежного МСЕ-розрахунку. Повний запуск усіх первинних програм і перевірних оболонок на чистій машині ще не проведено.

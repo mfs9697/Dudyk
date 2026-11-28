@@ -22,3 +22,6 @@ Base ec6374cbb0bf334e805d5d75f3e6a3296a915e7d. Scope: source-level scientific/ed
 - No complete literature gap review; existing publications include corner yielding and cohesive lengths, so novelty must be established for the specific closed-contact V-crack configuration and its residual field, not the generic idea of small-scale yielding.
 - Exact full PDF not built in this session: container direct checkout fails DNS, GitHub connector only gives individual text, local Windows build is the established final layout gate. No claim of successful full XeLaTeX compilation. 
 - Open: independent FEM, other geometry/contrast, rigorous pole exclusion and sign proof, actual nonlinear correction to critical loading. Archive payloads still separate from Git. No submission or sending performed.
+
+## Reproduction script
+`verification/check_final_spectra.py` was executed locally against the pinned original pilot archive: all assertions passed. Local script SHA-256 71d446e65a666fdb56923968e7ca894bc833a0431bf8bf1fa8a79cade3ebd275. This script covers the trigonometric basis, adaptive factor quadrature, derivative, removable point, sampled winding, and active-axis opening checks.
