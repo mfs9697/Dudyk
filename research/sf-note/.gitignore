@@ -7,3 +7,4 @@
 *.fdb_latexmk
 /main.pdf
 !/evidence/run.log
+/build/

@@ -10,7 +10,7 @@
     xelatex -interaction=nonstopmode -halt-on-error main.tex
     xelatex -interaction=nonstopmode -halt-on-error main.tex
 
-## Одноразовий імпорт рисунків і доказових даних
-Поточний розділ компілюється без рисунків. Шість PNG та чотири файли evidence містяться в оригінальному Dudyk_SF_S01_LaTeX.zip, SHA-256 a6c45c2427b8fd0218ffc722ecbf7ad532b159dbce02df79da75844e0992d896. Через обмеження перенесення локальних бінарних файлів у GitHub їх ще не закомічено. Завантажте ZIP, виконайте Import-SF-Assets.ps1 із параметром -Archive, потім git add research/sf-note/figures research/sf-note/evidence з кореня репозиторію, commit і push. Скрипт перевіряє кожен файл за SHA256SUMS.txt і не переписує змінені файли. Вихідні розрахункові архіви Dudyk_SF_pilot.zip і Dudyk_SF_violation.zip зберігаються окремо. Їхні коди й повні поля поки не перенесено в GitHub.
+## Рисунки і доказові дані
+Шість PNG та чотири файли evidence уже наявні у гілці після імпорту з оригінального S01 ZIP. Повторний імпорт не потрібний. `SHA256SUMS.txt` зберігає очікувані контрольні суми; `Import-SF-Assets.ps1` залишено для відновлення з оригінального архіву. Вихідні розрахункові архіви Dudyk_SF_pilot.zip і Dudyk_SF_violation.zip зберігаються окремо. Їхні коди й повні поля поки не перенесено в GitHub.
 
 Робота триває по одному розділу. Наукові результати пілотного розрахунку ще підлягають незалежній верифікації.
