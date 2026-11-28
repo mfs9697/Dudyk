@@ -5,10 +5,17 @@
 ## Походження
 База: revision/ijf-round1, f10e2ec25a6ac38fec60dffd75fb520c2e3ca510. Рукопис IJF та його український переклад не змінюються.
 
-## Збирання
-У каталозі research/sf-note відкрийте main.tex у TeXstudio та використовуйте XeLaTeX (двічі). Потрібні DejaVu Serif, DejaVu Sans, DejaVu Sans Mono та пакети fontspec, polyglossia. Або в PowerShell:
-    xelatex -interaction=nonstopmode -halt-on-error main.tex
-    xelatex -interaction=nonstopmode -halt-on-error main.tex
+## Збирання без TeXstudio
+
+З кореневого каталогу репозиторію:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\research\sf-note\Build-SF-Note.ps1
+```
+
+Результат: `research/sf-note/build/main.pdf`. Параметр `-NoOpen` вимикає автоматичне відкриття PDF.
+
+Основний текст і формули використовують STIX Two Text та STIX Two Math, як у статті про кривину тріщини (CrackFromHoleLEFM, `paper/ukrainian_review/main_ua.tex`, commit `1102f541d425752b383a176b60b17a15e6781b8e`). Потрібні ті самі OTF-шрифти, доступні XeLaTeX, та пакет unicode-math. DejaVu Sans і DejaVu Sans Mono залишені для допоміжного беззарубкового та моноширинного тексту; основного тексту і формул вони не стосуються.
 
 ## Рисунки і доказові дані
 Шість PNG та чотири файли evidence уже наявні у гілці після імпорту з оригінального S01 ZIP. Повторний імпорт не потрібний. `SHA256SUMS.txt` зберігає очікувані контрольні суми; `Import-SF-Assets.ps1` залишено для відновлення з оригінального архіву. Вихідні розрахункові архіви Dudyk_SF_pilot.zip і Dudyk_SF_violation.zip зберігаються окремо. Їхні коди й повні поля поки не перенесено в GitHub.

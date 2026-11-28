@@ -1,14 +1,29 @@
 \usepackage[a4paper,margin=25mm]{geometry}
 \usepackage{fontspec}
-\defaultfontfeatures{Ligatures=TeX}
-\setmainfont{DejaVu Serif}
-\setsansfont{DejaVu Sans}
 \usepackage{polyglossia}
 \setdefaultlanguage{ukrainian}
 \setotherlanguage{english}
-\newfontfamily\cyrillicfont{DejaVu Serif}[Script=Cyrillic]
+% Font settings from CrackFromHoleLEFM, paper/ukrainian_review/main_ua.tex
+% Source commit: 1102f541d425752b383a176b60b17a15e6781b8e.
+\setmainfont{STIXTwoText-Regular.otf}[
+  BoldFont=STIXTwoText-Bold.otf,
+  ItalicFont=STIXTwoText-Italic.otf,
+  BoldItalicFont=STIXTwoText-BoldItalic.otf]
+\newfontfamily\cyrillicfont{STIXTwoText-Regular.otf}[
+  Script=Cyrillic,
+  Ligatures=TeX,
+  BoldFont=STIXTwoText-Bold.otf,
+  ItalicFont=STIXTwoText-Italic.otf,
+  BoldItalicFont=STIXTwoText-BoldItalic.otf]
+\setsansfont{DejaVu Sans}
 \newfontfamily\cyrillicfontsf{DejaVu Sans}[Script=Cyrillic]
-\usepackage{amsmath,amssymb,mathtools,bm}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage{etoolbox}
+\usepackage{unicode-math}
+\setmathfont{STIXTwoMath-Regular.otf}[Scale=1.0]
+% Match the mathematical alphabets and bold notation of the curvature paper.
+\AtBeginDocument{\let\mathsf\symsf}
+\newcommand{\bm}[1]{\ifstrequal{#1}{0}{\symbf{#1}}{\symbfit{#1}}}
 \usepackage{booktabs,array,graphicx}
 \usepackage{xcolor}
 \usepackage{caption}
