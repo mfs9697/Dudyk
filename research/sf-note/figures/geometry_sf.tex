@@ -5,8 +5,8 @@
   cohesive/.style={draw=teal!75!black,line width=1.6pt},
   interface/.style={draw=black!65,line width=0.6pt},
   axisline/.style={draw=black!45,densely dashed,line width=0.45pt}]
-\foreach \offset/\tag in {0/а,7.8/б}{
-  \begin{scope}[xshift=\offset cm]
+\foreach \panelshift/\panellabel in {0/а,7.8/б}{
+  \begin{scope}[xshift=\panelshift cm]
     \fill[blue!6] (-3.55,-2.0) rectangle (3.55,2.0);
     \fill[orange!12] (0,0)--(2,2)--(3.55,2)--(3.55,-2)--(2,-2)--cycle;
     \draw[black!30,line width=.4pt] (-3.55,-2) rectangle (3.55,2);
@@ -19,15 +19,15 @@
     \fill (1.52,-1.52) circle (1.1pt);
     \draw[->,thin] (0,0)--(3.37,0) node[right,inner sep=1pt] {$x$};
     \draw[->,thin] (0,0)--(0,1.87) node[above,inner sep=1pt] {$y$};
-    \draw[thin] (0.78,0) arc[start angle=0,end angle=45,radius=.78cm];
+    \draw[thin] (0.78,0) arc[start angle=0,end angle=45,radius=0.7332cm];
     \node at (1.02,.41) {$\alpha$};
     \node[above left,inner sep=1pt] at (0,0) {$O$};
     \fill (0,0) circle (1.25pt);
     \node at (-2.48,1.43) {$E_1,\nu_1$};
     \node at (2.66,.66) {$E_2,\nu_2$};
     \node[above left,inner sep=1pt] at (.88,.88) {$l$};
-    \node[below] at (0,-2.02) {(\tag)};
-    \ifdim\offset pt>0pt
+    \node[below] at (0,-2.02) {(\panellabel)};
+    \ifdim\panelshift pt>0pt
       \draw[cohesive] (-1.85,0)--(0,0);
       \fill[teal!75!black] (-1.85,0) circle (1.5pt);
       \node[above left,inner sep=1pt] at (-1.85,0) {$D$};
