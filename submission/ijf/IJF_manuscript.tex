@@ -358,6 +358,26 @@ are equal, whereas $\tau_{r\theta}=0$ sets their common value to zero
 because the contacting crack faces are frictionless. The condition
 $\jump{u_\theta}=0$ prevents normal separation of those faces.
 
+In the original finite-length interfacial-crack configuration, the
+frictionless closed-contact conditions apply only on
+$\theta=\alpha$, $0<r<l$. On the intact part of the interface beyond
+the branch tip, perfect bonding requires continuity of both displacement
+components and both traction components:
+\begin{equation*}
+  \theta=\alpha,\quad r>l:\qquad
+  \jump{u_r}=0,\quad \jump{u_\theta}=0,\quad
+  \jump{\sigma_\theta}=0,\quad \jump{\tau_{r\theta}}=0,
+\end{equation*}
+where $u_r$ is the radial displacement component. In the inner
+radial coordinate $r/d_i$, the bonded part begins at $l/d_i$,
+which tends to infinity in the small-scale limit $d_i/l\to0$.
+Consequently, the interface conditions in
+Eq.~\eqref{eq:interface-boundary-conditions} are imposed for all $r>0$
+in the leading-order local problem. The finite branch length is retained
+through matching to the outer field of the stationary interfacial crack,
+rather than through explicit boundary conditions on the bonded part of
+the interface in the inner problem.
+
 Let $j=3-i$ denote the other material. On the active bisector
 $\theta=\beta_i$, the process-zone segment $0<r<d_i$ is traction-controlled,
 whereas the continuation ahead of the zone remains closed by
